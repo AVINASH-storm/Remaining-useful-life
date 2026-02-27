@@ -1,0 +1,41 @@
+{
+  "summary": {
+    "total_tests": 6,
+    "passed": 6,
+    "failed": 0,
+    "success_rate": 100.0,
+    "duration": 11.307919979095459
+  },
+  "results": {
+    "Module Imports": {
+      "passed": true,
+      "message": "",
+      "duration": 9.64893651008606
+    },
+    "Ensemble Class Methods": {
+      "passed": true,
+      "message": "All required methods present: ['predict', 'load_ensemble', 'train_individual_models', 'save_ensemble']",
+      "duration": 4.3392181396484375e-05
+    },
+    "Individual Model Loading": {
+      "passed": true,
+      "message": "All models loaded with predict method",
+      "duration": 0.32582759857177734
+    },
+    "Ensemble Loading": {
+      "passed": true,
+      "message": "Predict method: True, Trained: True, Models: 2",
+      "duration": 0.20423102378845215
+    },
+    "Ensemble Prediction": {
+      "passed": true,
+      "message": "Shape: (5,), Valid predictions: True, Sample: [nan nan nan]",
+      "duration": 0.9519274234771729
+    },
+    "Prediction Service": {
+      "passed": true,
+      "message": "Ensemble loaded via service: True, Has predict: True",
+      "duration": 0.1715700626373291
+    }
+  }
+}

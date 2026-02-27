@@ -1,0 +1,65 @@
+{
+  "final_validation_report.json": {
+    "file_type": "JSON",
+    "file_path": "final_validation_report.json",
+    "timestamp": "2026-01-25T15:58:16.766731",
+    "type": "Final Validation Report",
+    "total_tests": 9,
+    "passed_tests": 9,
+    "failed_tests": 0,
+    "success_rate": 100.0,
+    "overall_status": "PASSED"
+  },
+  "ensemble_test_results.json": {
+    "file_type": "JSON",
+    "file_path": "ensemble_test_results.json",
+    "timestamp": "2026-01-25T15:58:16.767359",
+    "type": "API Test Results",
+    "total_tests": 6,
+    "passed_tests": 6,
+    "failed_tests": 0,
+    "success_rate": 100.0
+  },
+  "api_test_results.json": {
+    "file_type": "JSON",
+    "file_path": "api_test_results.json",
+    "timestamp": "2026-01-25T15:58:16.768012",
+    "type": "Generic JSON Results",
+    "keys": [
+      "Health Endpoint",
+      "Models Endpoint",
+      "Ensemble Load Endpoint",
+      "Ensemble Metrics Endpoint",
+      "Ensemble Prediction",
+      "Error Handling - Invalid Subset"
+    ]
+  },
+  "ensemble_test_results.log": {
+    "file_type": "Log",
+    "file_path": "ensemble_test_results.log",
+    "timestamp": "2026-01-25T15:58:16.768778",
+    "total_lines": 186,
+    "log_levels": {
+      "INFO": 159,
+      "ERROR": 0,
+      "WARNING": 0,
+      "DEBUG": 0
+    },
+    "success_count": 39,
+    "failure_count": 3,
+    "success_rate": 92.85714285714286,
+    "recent_failures": [
+      "2026-01-25 15:49:24,081 - INFO - Failed: 0",
+      "2026-01-25 15:53:37,528 - INFO - Failed: 0",
+      "2026-01-25 15:56:51,753 - INFO - Failed: 0"
+    ],
+    "recent_successes": [
+      "2026-01-25 15:56:51,754 - INFO -   Ensemble Class Methods: PASS (0.00s)",
+      "2026-01-25 15:56:51,754 - INFO -   Individual Model Loading: PASS (0.33s)",
+      "2026-01-25 15:56:51,755 - INFO -   Ensemble Loading: PASS (0.20s)",
+      "2026-01-25 15:56:51,755 - INFO -   Ensemble Prediction: PASS (0.95s)",
+      "2026-01-25 15:56:51,755 - INFO -   Prediction Service: PASS (0.17s)"
+    ],
+    "error_patterns": []
+  }
+}

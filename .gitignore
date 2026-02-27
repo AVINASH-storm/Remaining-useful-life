@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test/Logs
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Output files
+*.txt (except tracked files)
+output.txt
+backend_output.txt
+frontend_output.txt
+batch_output.txt
+ensemble_output.txt
+import_log.txt
+
+# Model files (optional - include if you want to track them)
+# *.h5
+# *.joblib
+# *.pkl
+
+# Data exploration
+notebooks/.ipynb_checkpoints/
+.ipynb_checkpoints/
+
+# Environment
+.env
+.env.local

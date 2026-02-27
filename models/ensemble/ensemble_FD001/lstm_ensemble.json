@@ -1,0 +1,40 @@
+{
+  "config": {
+    "subset": "FD001",
+    "model_type": "lstm",
+    "random_state": 42,
+    "test_size": 0.2,
+    "sequence_length": 50,
+    "epochs": 100,
+    "batch_size": 64,
+    "lstm_units": [
+      100,
+      50
+    ],
+    "dropout": 0.2,
+    "learning_rate": 0.001
+  },
+  "sequence_length": 50,
+  "n_features": 17,
+  "feature_names": [
+    "op_setting_1",
+    "op_setting_2",
+    "sensor_2",
+    "sensor_3",
+    "sensor_4",
+    "sensor_7",
+    "sensor_8",
+    "sensor_9",
+    "sensor_11",
+    "sensor_12",
+    "sensor_13",
+    "sensor_14",
+    "sensor_15",
+    "sensor_17",
+    "sensor_20",
+    "sensor_21",
+    "cycle_norm"
+  ],
+  "model_type": "lstm",
+  "is_trained": true
+}

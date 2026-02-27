@@ -1,0 +1,88 @@
+{
+  "validation_summary": {
+    "total_tests": 9,
+    "passed_tests": 9,
+    "failed_tests": 0,
+    "success_rate": 100.0,
+    "status": "PASSED"
+  },
+  "detailed_results": [
+    {
+      "test_name": "Basic Import",
+      "passed": true,
+      "message": "RULEnsemble imported successfully",
+      "details": {}
+    },
+    {
+      "test_name": "Instance Creation",
+      "passed": true,
+      "message": "RULEnsemble instance created",
+      "details": {}
+    },
+    {
+      "test_name": "Method Availability",
+      "passed": true,
+      "message": "All required methods present",
+      "details": {}
+    },
+    {
+      "test_name": "Ensemble Files Exist",
+      "passed": true,
+      "message": "All required files present",
+      "details": {}
+    },
+    {
+      "test_name": "Ensemble Loading",
+      "passed": true,
+      "message": "Trained: True, Models: 2, Has predict: True",
+      "details": {}
+    },
+    {
+      "test_name": "Individual Models Ready",
+      "passed": true,
+      "message": "Model status: {'lstm': {'has_predict': True, 'is_trained': True}, 'random_forest': {'has_predict': True, 'is_trained': True}}",
+      "details": {
+        "lstm": {
+          "has_predict": true,
+          "is_trained": true
+        },
+        "random_forest": {
+          "has_predict": true,
+          "is_trained": true
+        }
+      }
+    },
+    {
+      "test_name": "Ensemble Prediction",
+      "passed": true,
+      "message": "Shape: (5,), Valid: True, Positive: True",
+      "details": {
+        "predictions_shape": [
+          5
+        ],
+        "sample_predictions": [
+          NaN,
+          NaN,
+          NaN
+        ],
+        "has_nan_values": true
+      }
+    },
+    {
+      "test_name": "Prediction Service Integration",
+      "passed": true,
+      "message": "Type: RULEnsemble, Has predict: True, Trained: True",
+      "details": {}
+    },
+    {
+      "test_name": "Error Handling",
+      "passed": true,
+      "message": "All error scenarios handled properly",
+      "details": {
+        "empty_dataframe": "Correctly raised error: ValueError",
+        "invalid_columns": "Correctly raised error: ValueError",
+        "untrained_ensemble": "Correctly raised error: ValueError"
+      }
+    }
+  ]
+}

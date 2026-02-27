@@ -1,0 +1,25 @@
+{
+  "weights": [
+    0.4,
+    0.6
+  ],
+  "model_names": [
+    "lstm",
+    "random_forest"
+  ],
+  "is_trained": true,
+  "config": {
+    "subset": "FD001",
+    "model_type": "ensemble",
+    "random_state": 42,
+    "test_size": 0.2,
+    "models": [
+      "lstm",
+      "random_forest"
+    ],
+    "weights": [
+      0.6,
+      0.4
+    ]
+  }
+}

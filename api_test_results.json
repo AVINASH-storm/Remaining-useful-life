@@ -1,0 +1,82 @@
+{
+  "Health Endpoint": {
+    "passed": true,
+    "message": "Status: healthy, Models: 0",
+    "response": {
+      "status": "healthy",
+      "timestamp": "2026-01-25T15:56:38.786106",
+      "version": "1.0.0",
+      "models_loaded": []
+    }
+  },
+  "Models Endpoint": {
+    "passed": true,
+    "message": "Total models: 1, Ensemble models: 1",
+    "response": [
+      {
+        "name": "ensemble_FD001",
+        "type": "ensemble",
+        "subset": "FD001",
+        "metrics": {},
+        "last_trained": null,
+        "is_active": false
+      }
+    ]
+  },
+  "Ensemble Load Endpoint": {
+    "passed": true,
+    "message": "Model loaded successfully",
+    "response": {
+      "status": "success",
+      "message": "Model ensemble_FD001 loaded successfully",
+      "model_info": {
+        "name": "ensemble_FD001",
+        "type": "ensemble",
+        "subset": "FD001",
+        "is_trained": true,
+        "weights": [
+          0.4,
+          0.6
+        ]
+      }
+    }
+  },
+  "Ensemble Metrics Endpoint": {
+    "passed": true,
+    "message": "RMSE: 24.98965358163717",
+    "response": {
+      "rmse": 24.98965358163717,
+      "mae": 20.663606424698866,
+      "mape": 51.71228056394524,
+      "r2_score": 0.6383729343951439
+    }
+  },
+  "Ensemble Prediction": {
+    "passed": true,
+    "message": "Predictions: 1, Processing time: 0.184s",
+    "response": {
+      "predictions": [
+        106.61904034755523
+      ],
+      "confidence_scores": [
+        0.7444368143074548
+      ],
+      "model_info": {
+        "name": "ensemble_FD001",
+        "type": "ensemble",
+        "subset": "FD001",
+        "is_trained": true,
+        "weights": [
+          0.4,
+          0.6
+        ]
+      },
+      "processing_time": 0.18387198448181152
+    }
+  },
+  "Error Handling - Invalid Subset": {
+    "passed": true,
+    "message": "Correctly returned 400 for invalid subset",
+    "response": "{\"detail\":\"Invalid subset. Must be one of: FD001, FD002, FD003, FD004\"}"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "config": {
+    "subset": "FD001",
+    "model_type": "random_forest",
+    "random_state": 42,
+    "test_size": 0.2,
+    "n_estimators": 100,
+    "max_depth": 10,
+    "min_samples_split": 5,
+    "min_samples_leaf": 2
+  },
+  "feature_names": [
+    "op_setting_1",
+    "op_setting_2",
+    "sensor_2",
+    "sensor_3",
+    "sensor_4",
+    "sensor_7",
+    "sensor_8",
+    "sensor_9",
+    "sensor_11",
+    "sensor_12",
+    "sensor_13",
+    "sensor_14",
+    "sensor_15",
+    "sensor_17",
+    "sensor_20",
+    "sensor_21",
+    "cycle_norm"
+  ],
+  "model_type": "random_forest",
+  "is_trained": true
+}
